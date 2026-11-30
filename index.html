@@ -109,7 +109,9 @@
 
     // Decrease Counter
     decreaseBtn.addEventListener("click", function() {
-
+        if(count==0){
+            return;
+        }
         count--;
 
         countDisplay.innerText = count;
